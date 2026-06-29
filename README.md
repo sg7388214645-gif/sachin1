@@ -1,2 +1,3 @@
-# sachin1
-this is my first project
+# Sachin 1
+This is my first git repository.
+Author - Sachin Gupta
